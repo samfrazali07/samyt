@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animated CV | Your Name</title>
+  <style>
+    /* --- GENERAL STYLE --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      animation: fadeInDown 2s ease;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #00f5ff, #ff00c8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: glow 3s infinite alternate;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.8;
+      margin-top: 10px;
+    }
+
+    /* --- SECTION STYLE --- */
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: slideIn 1.5s ease;
+    }
+
+    section:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.4);
+    }
+
+    h2 {
+      border-bottom: 2px solid #00f5ff;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+      font-size: 1.6rem;
+      text-transform: uppercase;
+      animation: fadeInLeft 1s ease;
+    }
+
+    p, li {
+      line-height: 1.8;
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    ul {
+      list-style-type: none;
+    }
+
+    ul li::before {
+      content: "★ ";
+      color: #00f5ff;
+    }
+
+    /* --- CONTACT BUTTON --- */
+    .contact-btn {
+      display: block;
+      margin: 30px auto 0;
+      width: 200px;
+      text-align: center;
+      background: linear-gradient(90deg, #00f5ff, #ff00c8);
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 0;
+      border-radius: 30px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      animation: pulse 2s infinite;
+    }
+
+    .contact-btn:hover {
+      box-shadow: 0 0 25px #00f5ff;
+      transform: translateY(-5px);
+    }
+
+    /* --- ANIMATIONS --- */
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-50px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInLeft {
+      0% { opacity: 0; transform: translateX(-50px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes slideIn {
+      0% { opacity: 0; transform: translateY(80px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes glow {
+      0% { text-shadow: 0 0 5px #00f5ff, 0 0 10px #00f5ff; }
+      100% { text-shadow: 0 0 15px #ff00c8, 0 0 30px #ff00c8; }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    /* --- RESPONSIVE --- */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      section {
+        margin: 20px;
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Your Name</h1>
+    <p>Web Developer | Designer | Coder</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>I am a passionate web developer with expertise in front-end technologies and creative UI/UX design. I love crafting visually appealing and responsive websites with smooth animations.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>React & Node.js</li>
+      <li>Java & C++ Programming</li>
+      <li>UI/UX Design & Animation</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p><strong>Bachelor of Computer Science</strong><br>
+    Jagannath University, 2023 - 2026</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <p><strong>Frontend Developer Intern</strong> - ABC Tech (2024)<br>
+    Built interactive dashboards and improved UI performance using React and CSS animations.</p>
+  </section>
+
+  <a href="mailto:youremail@example.com" class="contact-btn">Contact Me</a>
+
+</body>
+</html>
